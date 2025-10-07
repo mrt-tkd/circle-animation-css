@@ -1,0 +1,101 @@
+@font-face {
+  font-family: mrt;
+  src: url(../fonf/B\ Yekan_YasDL.com.ttf);
+}
+
+@keyframes loadnig {
+  0% {
+    transform: rotate3d() (0deg);
+    margin-left: 0px;
+  }
+
+  36% {
+    background-color: rgb(68, 68, 68);
+  }
+
+  100% {
+    transform: rotate3d(360deg);
+    margin-left: 400px;
+  }
+}
+
+@keyframes loadnigx {
+  0% {
+    transform: rotate() (0deg);
+    margin-left: 0px;
+  }
+
+  36% {
+    background-color: rgb(112, 0, 0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+    margin-left: 400px;
+  }
+}
+
+@keyframes x {
+  form {
+    transform: translateX(100px);
+    margin-right: 0px;
+  }
+
+  to {
+    transform: translateX(-300px);
+    margin-right: 400;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  background-color: red;
+  border: 2px solid yellow;
+  border-radius: 50%;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+  animation-name: loadnig;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-delay: 1s;
+}
+
+main {
+  display: flex;
+  justify-content: flex-end;
+  padding: 50px 0;
+  position: relative;
+  animation-name: x;
+  animation-duration: 4s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-delay: 1s;
+}
+
+footer {
+  display: flex;
+  justify-content: flex-start;
+  padding: 50px 0;
+  animation-name: loadnigx;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-delay: 1s;
+}
